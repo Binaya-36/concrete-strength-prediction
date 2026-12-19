@@ -1,0 +1,16 @@
+Model,Fold,RMSE
+Polynomial Regression + Manual GD,1,6.636055344571036
+Polynomial Regression + Manual GD,2,6.196502882055574
+Polynomial Regression + Manual GD,3,6.85861775657464
+Polynomial Regression + Manual GD,4,6.213997646527477
+Polynomial Regression + Manual GD,5,6.698215479705617
+Gradient Boosting Regression,1,4.438795218506087
+Gradient Boosting Regression,2,4.25975809883716
+Gradient Boosting Regression,3,4.95456712916864
+Gradient Boosting Regression,4,4.679814117947919
+Gradient Boosting Regression,5,4.566408714604401
+Linear Regression (Baseline),1,10.101250512797892
+Linear Regression (Baseline),2,10.184555160776345
+Linear Regression (Baseline),3,10.05278206581142
+Linear Regression (Baseline),4,10.182076803822934
+Linear Regression (Baseline),5,10.49302103545671
